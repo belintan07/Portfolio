@@ -13,6 +13,7 @@ import {
   X
 } from 'lucide-react';
 import './CommerceShowcase.css';
+import FoldSend from './FoldSend';
 
 const WHATSAPP_NUMBER = '918610662871';
 const EMAIL_ADDRESS = 'belintan07@gmail.com';
@@ -890,23 +891,42 @@ export default function CommerceShowcase() {
                   <span>{formatMoney(cartSummary.totalInr, cartSummary.totalUsd)}</span>
                 </div>
 
-                <div style={{ display: 'grid', gap: 8 }}>
-                  <a
-                    href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(buildOrderText())}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="cs-btn-primary"
-                    style={{ textDecoration: 'none', padding: '11px' }}
-                  >
-                    Order via WhatsApp
-                  </a>
-                  <a
-                    href={`mailto:${EMAIL_ADDRESS}?subject=${encodeURIComponent('New Package Order Inquiry')}&body=${encodeURIComponent(buildOrderText())}`}
-                    className="cs-btn-outline"
-                    style={{ padding: '10px' }}
-                  >
-                    Send Order via Email
-                  </a>
+                <div style={{ display: 'grid', gap: 10, justifyItems: 'stretch' }}>
+                  <FoldSend
+                    label="Order via WhatsApp"
+                    pendingLabel="Preparing"
+                    successLabel="Opened"
+                    background="#0070AD"
+                    color="#FFFFFF"
+                    width={376}
+                    height={46}
+                    radius={10}
+                    onSend={() => {
+                      window.open(
+                        `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(buildOrderText())}`,
+                        '_blank',
+                        'noopener,noreferrer'
+                      );
+                      return Promise.resolve();
+                    }}
+                  />
+                  <FoldSend
+                    label="Send Order via Email"
+                    pendingLabel="Opening"
+                    successLabel="Drafted"
+                    background="#0D2B4E"
+                    color="#FFFFFF"
+                    width={376}
+                    height={44}
+                    radius={10}
+                    onSend={() => {
+                      window.open(
+                        `mailto:${EMAIL_ADDRESS}?subject=${encodeURIComponent('New Package Order Inquiry')}&body=${encodeURIComponent(buildOrderText())}`,
+                        '_blank'
+                      );
+                      return Promise.resolve();
+                    }}
+                  />
                 </div>
               </div>
             )}

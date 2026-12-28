@@ -18,6 +18,7 @@ import {
 } from 'lucide-react';
 import GradientText from './components/GradientText';
 import CommerceShowcase from './components/CommerceShowcase';
+import FoldSend from './components/FoldSend';
 
 /* ==========================================================================
    1. Unified Styles (Capgemini Enterprise Theme + React Bits LogoLoop)
@@ -5481,9 +5482,28 @@ function ContactFooter({ onNavigatePage }) {
     window.open(`mailto:belintan07@gmail.com?subject=${subject}&body=${body}`, '_blank');
   };
 
+  const handleFoldSend = () => {
+    const emailEl = emailInputRef.current;
+    const isNativeEmailValid = emailEl ? emailEl.checkValidity() : true;
+    const isEmailValid = isNativeEmailValid && EMAIL_VALIDATION_REGEX.test(form.email.trim());
+    if (form.name.trim().length < 2 || !isEmailValid || !form.scope) {
+      setToast('Please enter your name, valid email, and select a service scope.');
+      if (!isEmailValid && emailEl) emailEl.focus();
+      return Promise.reject(new Error('Validation failed'));
+    }
+    setToast('Thank you! Opening direct inquiry draft.');
+    const subject = encodeURIComponent(`Project Inquiry: ${form.scope} — ${form.name}`);
+    const body = encodeURIComponent(
+      `Name: ${form.name}\nEmail: ${form.email}\nPhone: ${form.phone}\nTimeline: ${form.timeline}\nCity/Budget: ${form.city}\nScope: ${form.scope}\nMessage: ${form.message}`
+    );
+    window.open(`mailto:belintan07@gmail.com?subject=${subject}&body=${body}`, '_blank');
+    return Promise.resolve();
+  };
+
   const openWhatsApp = () => {
-    const text = `Hi Belintan! Name: ${form.name || 'Client'}, Scope: ${form.scope || 'Web / Full-Stack Project'}, Timeline: ${form.timeline || 'Flexible'}`;
+    const text = `Hi Belintan! Name: ${form.name || 'Client'}, Scope: ${form.scope || 'Social Media & Sales Growth'}, Timeline: ${form.timeline || 'Flexible'}`;
     window.open(`https://wa.me/918610662871?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+    return Promise.resolve();
   };
 
   const handleFooterViewClick = (e, page) => {
@@ -5639,42 +5659,45 @@ function ContactFooter({ onNavigatePage }) {
                   required
                 >
                   <option value="" disabled>
-                    Select Business Scope / Service *
+                    Select Growth Scope / Service *
                   </option>
-                  <option value="Starter Landing Page">Starter Landing Page (&#8377;4,499)</option>
-                  <option value="Corporate Business Website">Corporate Business Website (&#8377;8,999)</option>
-                  <option value="Digital Marketing & SEO Bundle">Digital Marketing &amp; SEO Bundle (&#8377;13,499)</option>
-                  <option value="CRM / HRMS / Clinic Business Portal">Business Portal (CRM / HRMS / Clinic System)</option>
+                  <option value="Full Social Media & Content Handling">Full Social Media &amp; Content Handling (₹10,000/mo)</option>
+                  <option value="Meta & Google Ads Sales Sprint">Meta &amp; Google Ads Sales Sprint (₹12,000)</option>
+                  <option value="Conversion Website / Landing Page">Conversion Website / Landing Page (₹7,500+)</option>
+                  <option value="All-in-One Sales & Social Growth Retainer">All-in-One Sales &amp; Social Growth Retainer (₹18,500/mo)</option>
                 </select>
                 <textarea
                   className="cg-input"
                   rows={3}
-                  placeholder="Briefly describe your business goals, service requirements, or timeline..."
+                  placeholder="Briefly describe your business, monthly sales target, or social channels..."
                   value={form.message}
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
                 />
-                <StarBorder
-                  type="submit"
-                  color="#FFFFFF"
-                  trailColor="#8CE2FF"
-                  duration={3.6}
-                  stars={2}
-                  trailLength={0.35}
-                  thickness={1.5}
-                  radius={999}
-                  glow={0.7}
-                  sparkle
-                  hover="brighten"
-                  clickPulse
-                  theme="dark"
-                  backgroundColor="#0070AD"
-                  textColor="#FFFFFF"
-                  borderColor="rgba(18, 171, 219, 0.55)"
-                  style={{ width: '100%' }}
-                >
-                  <span>Send Project Request</span>
-                  <ArrowRight size={15} />
-                </StarBorder>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', alignItems: 'center' }}>
+                  <FoldSend
+                    label="Send Inquiry"
+                    pendingLabel="Sending"
+                    successLabel="Sent"
+                    retryLabel="Try again"
+                    background="#0070AD"
+                    color="#FFFFFF"
+                    width={196}
+                    height={46}
+                    radius={12}
+                    onSend={handleFoldSend}
+                  />
+                  <FoldSend
+                    label="Send on WhatsApp"
+                    pendingLabel="Opening"
+                    successLabel="Opened"
+                    background="#0D2B4E"
+                    color="#FFFFFF"
+                    width={196}
+                    height={46}
+                    radius={12}
+                    onSend={openWhatsApp}
+                  />
+                </div>
                 <button
                   type="button"
                   onClick={openWhatsApp}
