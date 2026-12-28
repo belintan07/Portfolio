@@ -17,6 +17,7 @@ import {
   Zap
 } from 'lucide-react';
 import GradientText from './components/GradientText';
+import CommerceShowcase from './components/CommerceShowcase';
 
 /* ==========================================================================
    1. Unified Styles (Capgemini Enterprise Theme + React Bits LogoLoop)
@@ -69,6 +70,10 @@ body {
 #services,
 #insights,
 #pricing,
+#store,
+#work,
+#process,
+#faq,
 #templates-studio,
 #contact {
   scroll-margin-top: 84px;
@@ -81,6 +86,10 @@ body {
   #services,
   #insights,
   #pricing,
+  #store,
+  #work,
+  #process,
+  #faq,
   #templates-studio,
   #contact {
     scroll-margin-top: 132px;
@@ -3997,6 +4006,12 @@ function Navbar({ activePage, onNavigatePage, theme, toggleTheme }) {
           <button type="button" className="cg-nav-link" onClick={() => goSection('insights')}>
             Insights
           </button>
+          <button type="button" className="cg-nav-link" onClick={() => goSection('store')}>
+            Store
+          </button>
+          <button type="button" className="cg-nav-link" onClick={() => goSection('work')}>
+            Work
+          </button>
           <a
             href="?view=pricing"
             className={`cg-nav-link ${activePage === 'pricing' ? 'active' : ''}`}
@@ -6041,6 +6056,7 @@ export default function App() {
             <TechStackSection />
             <ServicesInsightsSection onNavigatePage={navigateToPage} />
             <PricingSection />
+            <CommerceShowcase />
           </>
         )}
 

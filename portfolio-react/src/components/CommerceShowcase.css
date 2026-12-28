@@ -1,0 +1,567 @@
+/* ==========================================================================
+   Commerce Showcase, Case Studies, Process, FAQ & Cart Drawer
+   Uses existing Capgemini Enterprise CSS variables (--cg-blue, --bg-primary, etc.)
+   for seamless Light & Dark theme compatibility.
+   ========================================================================== */
+
+.cs-section {
+  padding: 84px 0;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  border-top: 1px solid var(--border-color);
+}
+
+.cs-section-alt {
+  padding: 84px 0;
+  background: var(--bg-soft);
+  color: var(--text-primary);
+  border-top: 1px solid var(--border-color);
+}
+
+.cs-header-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.cs-sub {
+  margin: 8px 0 0;
+  color: var(--text-secondary);
+  max-width: 660px;
+  line-height: 1.65;
+  font-size: 0.98rem;
+}
+
+.cs-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.cs-currency-toggle {
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--card-bg);
+}
+
+.cs-currency-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  padding: 8px 13px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.cs-currency-btn.active {
+  background: var(--cg-blue);
+  color: #ffffff;
+}
+
+.cs-cart-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--cg-blue);
+  background: var(--cg-blue);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.cs-cart-trigger:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.cs-cart-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--cg-blue);
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+
+.cs-controls-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.cs-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cs-pill {
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  color: var(--text-secondary);
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.cs-pill:hover {
+  border-color: var(--cg-blue);
+  color: var(--text-primary);
+}
+
+.cs-pill.active {
+  background: var(--cg-blue);
+  border-color: var(--cg-blue);
+  color: #ffffff;
+}
+
+.cs-search-sort {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.cs-search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.cs-search-icon {
+  position: absolute;
+  left: 11px;
+  color: var(--text-secondary);
+  pointer-events: none;
+}
+
+.cs-input,
+.cs-select {
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  color: var(--text-primary);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  outline: none;
+}
+
+.cs-input {
+  padding-left: 34px;
+  min-width: 210px;
+}
+
+.cs-input:focus,
+.cs-select:focus {
+  border-color: var(--cg-blue);
+}
+
+.cs-promo-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: 8px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  margin-bottom: 26px;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.cs-promo-banner strong {
+  color: var(--cg-blue);
+}
+
+.cs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.cs-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.cs-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--cg-blue);
+  box-shadow: 0 12px 28px rgba(0, 112, 173, 0.12);
+}
+
+.cs-card-media {
+  position: relative;
+  height: 172px;
+  background: var(--bg-surface);
+  overflow: hidden;
+}
+
+.cs-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cs-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: var(--cg-navy);
+  color: #ffffff;
+}
+
+.cs-badge.bestseller {
+  background: var(--cg-blue);
+}
+
+.cs-badge.popular {
+  background: #0d9488;
+}
+
+.cs-card-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 10px;
+}
+
+.cs-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--cg-blue);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.cs-card-title {
+  margin: 0;
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.35;
+}
+
+.cs-card-summary {
+  margin: 0;
+  font-size: 0.87rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  flex: 1;
+}
+
+.cs-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.cs-price-now {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.cs-price-compare {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  text-decoration: line-through;
+}
+
+.cs-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.cs-btn-primary {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 12px;
+  border-radius: 6px;
+  border: none;
+  background: var(--cg-blue);
+  color: #ffffff;
+  font-size: 0.83rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cs-btn-primary:hover {
+  opacity: 0.92;
+}
+
+.cs-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 0.83rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.cs-btn-outline:hover {
+  border-color: var(--cg-blue);
+  color: var(--cg-blue);
+}
+
+/* Case Studies */
+.cs-work-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 20px;
+}
+
+.cs-graphic-cover {
+  height: 172px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #07192e 0%, #0d2b4e 55%, #0070ad 100%);
+  color: #ffffff;
+}
+
+.cs-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cs-tag {
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
+
+/* Process & FAQ */
+.cs-process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 26px;
+}
+
+.cs-step-card {
+  padding: 22px;
+  border-radius: 8px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+}
+
+.cs-step-num {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--cg-blue);
+  margin-bottom: 8px;
+}
+
+.cs-faq-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+  max-width: 860px;
+}
+
+.cs-faq-item {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--card-bg);
+  overflow: hidden;
+}
+
+.cs-faq-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 0.96rem;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.cs-faq-ans {
+  padding: 0 20px 16px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+/* Modal & Cart Drawer */
+.cs-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 17, 30, 0.65);
+  backdrop-filter: blur(4px);
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.cs-modal {
+  width: 100%;
+  max-width: 620px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.32);
+}
+
+.cs-drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 17, 30, 0.6);
+  backdrop-filter: blur(3px);
+  z-index: 1250;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.cs-drawer {
+  width: 100%;
+  max-width: 420px;
+  height: 100%;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  border-left: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+  overflow-y: auto;
+}
+
+.cs-drawer-items {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.cs-cart-item {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 12px;
+  background: var(--bg-soft);
+}
+
+.cs-qty-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.cs-qty-ctrl {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cs-icon-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.cs-variant-list {
+  display: grid;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.cs-variant-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-soft);
+  color: var(--text-primary);
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.cs-variant-btn.active {
+  border-color: var(--cg-blue);
+  background: rgba(0, 112, 173, 0.12);
+}
