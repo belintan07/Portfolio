@@ -27,44 +27,44 @@ const PROMO_RULES = {
 
 const PRODUCTS = [
   {
-    id: 'pkg-ecommerce-store',
-    name: 'Launch-Ready E-Commerce Website',
-    category: 'E-Commerce Packages',
+    id: 'pkg-social-handling',
+    name: 'Full Social Media & Content Handling',
+    category: 'Social Media',
     badge: 'Bestseller',
     badgeType: 'bestseller',
-    image: '/images/store/store-ecommerce.jpg',
-    delivery: '10-14 Days Delivery',
-    summary: 'Complete mobile-first online store with catalog filters, cart drawer, checkout flow, and UPI/card readiness.',
-    description: 'Designed for emerging D2C brands, retail shops, and digital sellers ready to convert visitors into paid orders.',
+    image: '/images/store/store-whatsapp.jpg',
+    delivery: 'Monthly Retainer',
+    summary: 'Complete Instagram, Facebook & LinkedIn management with content calendars, Reels, carousels, captions & DM handling.',
+    description: 'Built for businesses and organizations that want consistent daily brand presence, audience trust, and inbound sales inquiries.',
     deliverables: [
-      'Responsive storefront (Home, Collections, Product Detail, Cart, Contact)',
-      'UPI, Razorpay / Stripe or WhatsApp checkout readiness',
-      'Basic on-page SEO, metadata, sitemap & speed tuning',
-      'Analytics & Meta Pixel installation checklist',
-      'Handover walkthrough + 14 days post-launch bug support'
+      'Monthly content strategy & posting calendar (12–20 posts/Reels)',
+      'Custom graphic posts, carousel copywriting & Reels direction',
+      'Hashtag research, bio optimization & highlight covers',
+      'Active comment & DM lead-routing workflow',
+      'Monthly reach, engagement & lead-growth report'
     ],
+    suffix: '/mo',
     variants: [
-      { id: 'starter', label: 'Starter (up to 25 SKUs)', inr: 18000, usd: 220, compareInr: 22000, compareUsd: 270 },
-      { id: 'growth', label: 'Growth (100+ SKUs + SEO)', inr: 29500, usd: 355, compareInr: 36000, compareUsd: 430 },
-      { id: 'custom', label: 'Custom Full-Stack', inr: 45000, usd: 540, compareInr: 55000, compareUsd: 660 }
+      { id: 'starter-sm', label: 'Starter (12 Posts/Reels + Handling)', inr: 10000, usd: 120, compareInr: 13500, compareUsd: 160 },
+      { id: 'growth-sm', label: 'Growth (20 Posts/Reels + 2 Platforms)', inr: 16500, usd: 199, compareInr: 21000, compareUsd: 250 }
     ]
   },
   {
     id: 'pkg-paid-ads-sprint',
-    name: 'Meta & Google Ads Growth Sprint',
+    name: 'Meta & Google Ads Sales Sprint',
     category: 'Digital Marketing',
     badge: 'Popular',
     badgeType: 'popular',
     image: '/images/store/store-ads.jpg',
     delivery: '30-Day Sprint',
-    summary: 'End-to-end paid acquisition setup, audience testing structure, conversion tracking, and weekly optimization.',
-    description: 'Built for brands that want disciplined ad testing and clear ROI reporting instead of boosted posts without tracking.',
+    summary: 'Performance ad campaigns engineered to hit monthly lead and sales targets with Pixel tracking and weekly optimization.',
+    description: 'Disciplined paid acquisition across Meta (Instagram/Facebook) and Google Search so every rupee/dollar of ad spend is tracked.',
     deliverables: [
-      'Full account audit, funnel map & offer angle brief',
-      'Campaign structure (prospecting, retargeting & high-intent search)',
+      'Offer positioning, funnel map & audience targeting strategy',
+      'Campaign setup (cold prospecting, retargeting & search)',
       'Meta Pixel / Conversion API & UTM tracking validation',
-      'Ad copy variants & creative direction cards',
-      '4 weekly performance reports with clear next actions'
+      'High-converting ad copy & creative angle variants',
+      '4 weekly ROAS, CPL & sales-target performance reports'
     ],
     variants: [
       { id: 'single', label: 'Single Channel (Meta OR Google)', inr: 12000, usd: 145, compareInr: 15000, compareUsd: 180 },
@@ -73,213 +73,156 @@ const PRODUCTS = [
   },
   {
     id: 'pkg-landing-page',
-    name: 'Conversion-First Landing Page',
-    category: 'E-Commerce Packages',
+    name: 'Conversion-First Website / Landing Page',
+    category: 'Conversion Websites',
     badge: 'Fast Turnaround',
     badgeType: 'default',
     image: '/images/store/store-landing.jpg',
     delivery: '5-7 Days Delivery',
-    summary: 'High-converting sales or lead-generation page tailored for Meta/Google ad clicks with mobile-first UX.',
-    description: 'Ideal for product launches, seasonal offers, or local business lead generation where page speed and hierarchy drive clicks.',
+    summary: 'High-converting sales or lead-generation website tailored for Meta/Google ad clicks and instant WhatsApp inquiries.',
+    description: 'Ideal for businesses running ads or social campaigns that need a trustworthy destination to convert visitors into booked leads or orders.',
     deliverables: [
-      'Custom responsive hero, benefits, proof, FAQ & CTA flow',
-      'Lead form validation + instant WhatsApp handoff option',
-      'Mobile speed & Lighthouse accessibility optimization',
-      'Tracking-ready event hooks for ad platforms'
+      'Mobile-first hero, offer proof, FAQ & direct CTA flow',
+      'Lead form + instant WhatsApp inquiry handoff',
+      'Fast page speed & on-page SEO setup',
+      'Meta Pixel & Google Analytics event hooks'
     ],
     variants: [
-      { id: 'standard', label: 'Single Offer Page', inr: 7500, usd: 90, compareInr: 9500, compareUsd: 115 },
-      { id: 'ab', label: 'Page + A/B Headline Variant', inr: 10500, usd: 128, compareInr: 13000, compareUsd: 158 }
+      { id: 'standard', label: 'Conversion Landing Page', inr: 7500, usd: 90, compareInr: 9500, compareUsd: 115 },
+      { id: 'business-site', label: 'Full Business Website (5+ Pages)', inr: 18000, usd: 220, compareInr: 22000, compareUsd: 270 }
+    ]
+  },
+  {
+    id: 'pkg-whatsapp-funnel',
+    name: 'WhatsApp & DM Sales Funnel Setup',
+    category: 'Digital Marketing',
+    badge: 'Popular',
+    badgeType: 'popular',
+    image: '/images/store/store-uikit.jpg',
+    delivery: '3-5 Days Delivery',
+    summary: 'Turn Instagram DMs and click-to-WhatsApp ads into organized sales with catalog setup and follow-up scripts.',
+    description: 'Designed for retail, clinics, service brands, and D2C businesses where buyers confirm quotes or orders over WhatsApp.',
+    deliverables: [
+      'WhatsApp Business profile & catalog setup (up to 30 items)',
+      'Sales-closing quick-reply script bank & follow-up flows',
+      'Click-to-WhatsApp ad & website routing setup',
+      'Lead & order tracking sheet template'
+    ],
+    variants: [
+      { id: 'core', label: 'Core Funnel & Scripts', inr: 6500, usd: 79, compareInr: 8500, compareUsd: 102 },
+      { id: 'ads-combo', label: 'Funnel + CTWA Ad Launch', inr: 11500, usd: 138, compareInr: 14500, compareUsd: 175 }
     ]
   },
   {
     id: 'pkg-seo-audit',
-    name: 'SEO & Store Speed Audit Pack',
+    name: 'Local SEO & Google Business Growth Pack',
     category: 'Digital Marketing',
     badge: 'New',
     badgeType: 'default',
     image: '/images/store/store-seo.jpg',
     delivery: '4-5 Days Delivery',
-    summary: 'Actionable technical SEO roadmap, Lighthouse speed diagnostics, keyword map, and product page schema checklist.',
-    description: 'Stop losing organic buyers to slow pages and invisible category URLs. Receive a prioritized PDF + spreadsheet roadmap.',
+    summary: 'Rank higher on Google Search & Maps with keyword mapping, Google Business Profile optimization, and on-page fixes.',
+    description: 'Capture high-intent local and organic buyers searching for your products or services without paying for every click.',
     deliverables: [
-      'Core Web Vitals & mobile speed bottleneck breakdown',
-      'Commercial keyword research (30-50 buyer-intent terms)',
-      'On-page meta title, heading & internal link fixes',
-      'Google Business Profile & sitemap indexing checklist'
+      'Google Business Profile optimization & post plan',
+      'Commercial keyword map (30-50 buyer-intent terms)',
+      'On-page meta titles, headings & speed checklist',
+      'Actionable 30-day organic ranking roadmap'
     ],
     variants: [
       { id: 'audit-only', label: 'Audit & Action Roadmap', inr: 5500, usd: 65, compareInr: 7500, compareUsd: 90 },
-      { id: 'audit-fix', label: 'Audit + On-Site Fixes', inr: 10500, usd: 125, compareInr: 13500, compareUsd: 162 }
-    ]
-  },
-  {
-    id: 'kit-storefront-ui',
-    name: 'CommerceHub Storefront UI Kit',
-    category: 'Templates & Kits',
-    badge: 'Digital Download',
-    badgeType: 'default',
-    image: '/images/store/store-uikit.jpg',
-    delivery: 'Instant File Delivery',
-    summary: 'Clean, zero-dependency HTML5/CSS3/JS storefront starter with category filters, cart drawer, and promo logic.',
-    description: 'Ship client demos or your own brand store faster with a production-ready responsive e-commerce template.',
-    deliverables: [
-      'Single-file + modular HTML/CSS/JS source package',
-      'Slide-over shopping cart, promo code & currency toggle',
-      'Quick view modal, FAQ accordion & WhatsApp order flow',
-      'Commercial license for unlimited client or personal stores'
-    ],
-    variants: [
-      { id: 'single-site', label: 'Solo License (1 Site)', inr: 1499, usd: 19, compareInr: 2499, compareUsd: 30 },
-      { id: 'agency', label: 'Freelancer License (Unlimited)', inr: 2999, usd: 36, compareInr: 4500, compareUsd: 55 }
-    ]
-  },
-  {
-    id: 'kit-launch-playbook',
-    name: 'E-Commerce Launch & Ads Playbook',
-    category: 'Templates & Kits',
-    badge: 'Digital Download',
-    badgeType: 'default',
-    image: '/images/store/store-playbook.jpg',
-    delivery: 'Instant PDF + Sheet',
-    summary: 'Practical SOP workbook covering SKU pricing, margin math, Meta ad testing, WhatsApp recovery scripts, and KPI sheets.',
-    description: 'Use a concise, operator-friendly launch checklist built from business fundamentals (BBA/MBA) and modern D2C workflows.',
-    deliverables: [
-      'Unit-economics & break-even ROAS calculator sheet',
-      'Pre-launch storefront QA & trust checklist (45 points)',
-      'WhatsApp & email cart-recovery copy templates',
-      '30-day organic + paid launch calendar'
-    ],
-    variants: [
-      { id: 'ebook', label: 'Playbook + KPI Sheet', inr: 899, usd: 12, compareInr: 1499, compareUsd: 19 }
-    ]
-  },
-  {
-    id: 'pkg-whatsapp-funnel',
-    name: 'WhatsApp Commerce Funnel Setup',
-    category: 'Digital Marketing',
-    badge: 'Popular',
-    badgeType: 'popular',
-    image: '/images/store/store-whatsapp.jpg',
-    delivery: '3-5 Days Delivery',
-    summary: 'Turn direct inquiries and click-to-WhatsApp ads into organized orders with catalog setup and follow-up flows.',
-    description: 'Effective for Indian retail, boutique D2C, and local service brands where buyers prefer confirming sizing or quotes over chat.',
-    deliverables: [
-      'WhatsApp Business profile & catalog setup (up to 30 items)',
-      'Quick-reply script bank (greeting, pricing, COD, follow-up)',
-      'Click-to-WhatsApp link & website checkout routing',
-      'Order tracking Google Sheet workflow template'
-    ],
-    variants: [
-      { id: 'core', label: 'Core Catalog & Scripts', inr: 6500, usd: 79, compareInr: 8500, compareUsd: 102 },
-      { id: 'ads-combo', label: 'Funnel + CTWA Ad Launch', inr: 11500, usd: 138, compareInr: 14500, compareUsd: 175 }
+      { id: 'audit-fix', label: 'Audit + Full Implementation', inr: 10500, usd: 125, compareInr: 13500, compareUsd: 162 }
     ]
   },
   {
     id: 'retainer-monthly-growth',
-    name: 'Monthly Digital Growth Retainer',
+    name: 'All-in-One Sales & Social Growth Retainer',
     category: 'Retainers',
-    badge: 'Monthly',
+    badge: 'Best Value',
     badgeType: 'bestseller',
     image: '/images/store/store-retainer.jpg',
     delivery: 'Recurring Monthly',
-    summary: 'Dedicated e-commerce & marketing partner for store updates, campaign monitoring, SEO hygiene, and reporting.',
-    description: 'Ideal for growing businesses that want consistent weekly execution across storefront maintenance, ad campaigns, and analytics.',
+    summary: 'Dedicated freelance partner handling your social media, content, Meta/Google Ads, and landing page optimization.',
+    description: 'Built for organizations that want one accountable growth partner focused on hitting monthly lead and sales targets.',
     deliverables: [
-      'Ongoing store updates, banners, SKUs & bug troubleshooting',
-      'Active Meta / Google campaign monitoring & tuning',
-      'Monthly SEO health check & landing page improvements',
-      'Bi-weekly strategy call + transparent KPI summary'
+      'Full social media content & posting (Instagram + Facebook/LinkedIn)',
+      'Active Meta & Google Ads campaign management & optimization',
+      'Landing page & WhatsApp funnel conversion improvements',
+      'Bi-weekly strategy call + transparent sales/KPI reporting'
     ],
     suffix: '/mo',
     variants: [
-      { id: 'essentials', label: 'Essentials (Store + SEO)', inr: 15000, usd: 180, compareInr: 18000, compareUsd: 215 },
-      { id: 'growth', label: 'Growth (Store + Ads + SEO)', inr: 25000, usd: 300, compareInr: 30000, compareUsd: 360 }
+      { id: 'essentials', label: 'Growth (Social + Meta Ads)', inr: 18500, usd: 225, compareInr: 23000, compareUsd: 275 },
+      { id: 'scale', label: 'Scale (Social + Omni Ads + Web CRO)', inr: 28000, usd: 340, compareInr: 34000, compareUsd: 410 }
     ]
   }
 ];
 
 const CASE_STUDIES = [
   {
-    id: 'case-d2c-store',
-    title: 'D2C Apparel Store Architecture',
-    category: 'E-Commerce',
-    status: 'Concept Study',
-    image: '/images/store/case-d2c.jpg',
-    summary: 'End-to-end storefront blueprint designed for fast mobile product discovery, bundle offers, and WhatsApp cart recovery.',
-    tags: ['Shopify UX', 'CRO Blueprint', 'WhatsApp Recovery'],
-    challenge: 'Independent apparel brands lose high-intent mobile shoppers when product pages load slowly and lack size/COD clarity.',
-    approach: 'Structured a lightweight editorial collection flow with sticky size selectors, honest shipping badges, and two-click cart upsells.',
-    deliverables: ['Collection & PDP wireframe architecture', 'Checkout friction & trust-badge audit', 'Bundle pricing & AOV uplift model'],
+    id: 'case-social-engine',
+    title: 'Multi-Channel Social & Reels Growth System',
+    category: 'Social Media',
+    status: 'Growth Blueprint',
+    image: '/images/store/store-whatsapp.jpg',
+    summary: 'Structured content calendar, hook-driven Reels, and DM-to-WhatsApp routing built to turn followers into daily inquiries.',
+    tags: ['Social Handling', 'Reels Strategy', 'DM Funnel'],
+    challenge: 'Businesses post inconsistently without a clear offer hook, resulting in low reach and zero inbound sales inquiries.',
+    approach: 'Built a repeatable 4-pillar content system (Authority, Proof, Offer, Behind-the-Scenes) paired with clear DM and bio conversion CTAs.',
+    deliverables: ['30-day content calendar & hook templates', 'Bio, highlights & link-in-bio funnel', 'DM-to-WhatsApp lead qualification script'],
     github: ''
   },
   {
     id: 'case-paid-funnel',
-    title: 'Local Brand Meta & Search Funnel',
+    title: 'Local Brand Meta & Search Sales Funnel',
     category: 'Digital Marketing',
-    status: 'Concept Study',
+    status: 'Growth Blueprint',
     image: '/images/store/store-ads.jpg',
     summary: 'Full-funnel paid acquisition architecture connecting Meta discovery reels, high-intent Google search, and retargeting.',
-    tags: ['Meta Ads', 'Google Search', 'Funnel Analytics'],
-    challenge: 'Many small businesses burn budget on un-tracked boosted posts with zero separation between cold and warm buyers.',
-    approach: 'Built a repeatable three-stage funnel: hook creatives for cold traffic, exact-match search for active shoppers, and 14-day retargeting.',
-    deliverables: ['Campaign naming & UTM tracking standard', 'Audience segmentation matrix', 'Weekly CPA / ROAS tracker'],
+    tags: ['Meta Ads', 'Google Search', 'Sales Target ROI'],
+    challenge: 'Small businesses burn ad budget on un-tracked boosted posts with zero separation between cold and ready-to-buy audiences.',
+    approach: 'Built a three-stage funnel: hook creatives for cold traffic, high-intent search for active buyers, and 14-day objection-handling retargeting.',
+    deliverables: ['Campaign naming & UTM tracking standard', 'Audience segmentation matrix', 'Weekly CPL / ROAS & sales-target tracker'],
     github: ''
   },
   {
-    id: 'case-habitrack',
-    title: 'HabiTrack Global PWA',
-    category: 'Web Apps',
-    status: 'Live Build',
-    image: '',
-    graphicLabel: 'Progressive Web App',
-    graphicMetric: '95+ Score',
-    graphicSub: 'Performance · Accessibility · SEO',
-    summary: 'Retention-focused habit tracking web app featuring offline caching, gamified streaks, and a 95+ Lighthouse SEO/speed profile.',
-    tags: ['React.js', 'PWA', 'SEO', 'LocalStorage'],
-    challenge: 'Users drop off daily productivity apps when loading feels sluggish on mobile networks or streaks break offline.',
-    approach: 'Engineered an offline-first progressive web app with service worker caching and instant LocalStorage persistence.',
-    deliverables: ['Responsive PWA with offline caching', 'Gamified streak & leaderboard UI', 'Lighthouse 95+ performance & SEO tuning'],
-    github: 'https://github.com/belintan07/HabiTrack'
-  },
-  {
-    id: 'case-commerce-site',
-    title: 'Belintan Commerce & Freelance Hub',
-    category: 'E-Commerce',
-    status: 'Live Build',
-    image: '/images/store/store-ecommerce.jpg',
-    summary: 'Unified business positioning, live cart, promo engine, INR/USD toggle, and WhatsApp order capture.',
-    tags: ['React + Vite', 'Cart Engine', 'CRO'],
-    challenge: 'Freelancers typically separate their resume, portfolio, and service pricing across disconnected PDFs and chats.',
-    approach: 'Unified services, fixed-scope store packages, case studies, and direct cart-to-WhatsApp/email checkout in one hub.',
-    deliverables: ['Dynamic catalog with search, sort & category tabs', 'Live INR/USD switcher', 'Cart drawer & promo codes (SAVE10 / LAUNCH15)'],
-    github: 'https://github.com/belintan07/Portfolio'
+    id: 'case-d2c-store',
+    title: 'D2C Storefront & Conversion Landing Flow',
+    category: 'Conversion Websites',
+    status: 'Live Architecture',
+    image: '/images/store/case-d2c.jpg',
+    summary: 'Fast mobile-first website & checkout architecture designed to convert social and ad traffic into paid orders.',
+    tags: ['Conversion Web', 'WhatsApp Recovery', 'CRO'],
+    challenge: 'Mobile shoppers from Instagram ads bounce when landing pages load slowly or hide pricing and delivery reassurance.',
+    approach: 'Engineered a fast, trust-first landing & product flow with clear value propositions, social proof, and one-click WhatsApp confirmation.',
+    deliverables: ['High-converting landing & product layout', 'Pixel & analytics event setup', 'Abandoned-cart WhatsApp follow-up sequence'],
+    github: ''
   }
 ];
 
 const PROCESS_STEPS = [
-  { num: '01', title: 'Discovery & Offer Audit', desc: 'Align on business goals, target buyers, SKU/service mix, and existing funnel bottlenecks.' },
-  { num: '02', title: 'Architecture & Copy', desc: 'Map out the responsive UX, trust signals, checkout/WhatsApp flow, and conversion copy.' },
-  { num: '03', title: 'Build & Tracking QA', desc: 'Engineer clean, fast code with SEO metadata, Pixel/GA4 events, and mobile device QA.' },
-  { num: '04', title: 'Launch & Growth Sprint', desc: 'Go live with handover docs, 14-day support, and optional paid ads + CRO optimization.' }
+  { num: '01', title: 'Audit & Sales Target', desc: 'Align on your monthly revenue/lead targets, ideal customers, and current social or ad gaps.' },
+  { num: '02', title: 'Content & Funnel Plan', desc: 'Build your monthly content calendar, ad angles, and conversion website/WhatsApp flow.' },
+  { num: '03', title: 'Daily Execution & Ads', desc: 'Publish Reels/posts, manage community DMs, and launch tracked Meta & Google campaigns.' },
+  { num: '04', title: 'Optimize & Scale ROI', desc: 'Review weekly CPL, ROAS, and conversion data to double down on what drives sales.' }
 ];
 
 const FAQS = [
   {
-    q: 'Can I customize a Storefront or Business Portal package?',
-    a: 'Yes. Every package includes a discovery call to tailor pages, CRM/HRMS modules, payment gateways (Razorpay, Stripe, UPI), or ad channels to your exact business.'
+    q: 'What types of businesses or organizations do you handle?',
+    a: 'I work with retail & D2C brands, local businesses, clinics, startups, educational institutes, and service organizations looking for consistent social media handling and measurable sales growth.'
+  },
+  {
+    q: 'Do you handle both content creation and paid ads?',
+    a: 'Yes. You can book Social Media & Content Handling on its own, Meta/Google Ads Sprints, or the All-in-One Retainer that combines content, ads, and conversion landing pages.'
   },
   {
     q: 'How do promo codes SAVE10 and LAUNCH15 work?',
-    a: 'Apply SAVE10 in the cart drawer for 10% off any package or kit. Orders of Rs. 10,000+ (or $120+) qualify for LAUNCH15 for 15% off.'
+    a: 'Apply SAVE10 in the cart drawer for 10% off any package. Orders of Rs. 10,000+ (or $120+) qualify for LAUNCH15 for 15% off.'
   },
   {
-    q: 'Do you support both Indian (INR) and International (USD) clients?',
-    a: 'Yes. Use the INR / USD toggle above the store catalog to view transparent pricing and send your order brief via WhatsApp or Email.'
-  },
-  {
-    q: 'Where can I view the standalone Editorial Storefront Edition?',
-    a: 'Click "Open Editorial Storefront" in the Store header to launch the standalone /storefront.html edition in a new tab.'
+    q: 'Do you also build websites or landing pages for ad campaigns?',
+    a: 'Yes — as a supporting service, I build fast, mobile-first conversion websites and landing pages connected to your Meta Pixel, Google Analytics, and WhatsApp lead flow.'
   }
 ];
 
@@ -483,12 +426,12 @@ export default function CommerceShowcase() {
         <div className="cg-container">
           <div className="cs-header-row">
             <div>
-              <span className="cg-badge">[ E-COMMERCE STORE &amp; GROWTH KITS ]</span>
+              <span className="cg-badge">[ GROWTH PACKAGES &amp; RETAINERS ]</span>
               <h2 className="cg-section-title" id="store-heading" style={{ marginBottom: 0 }}>
-                Turnkey Store Packages &amp; Digital Marketing Sprints
+                Social Media Handling, Ads Sprints &amp; Conversion Websites
               </h2>
               <p className="cs-sub">
-                Fixed-scope websites, Meta/Google Ads sprints, UI kits, and WhatsApp funnels. Add packages to your cart and send your brief directly.
+                Fixed-scope monthly social media management, Meta/Google Ads sprints, WhatsApp funnels, and landing pages built to hit your sales targets.
               </p>
             </div>
 
@@ -548,7 +491,7 @@ export default function CommerceShowcase() {
 
           <div className="cs-controls-bar">
             <div className="cs-pills" role="tablist" aria-label="Filter store products">
-              {['All', 'E-Commerce Packages', 'Digital Marketing', 'Templates & Kits', 'Retainers'].map((cat) => (
+              {['All', 'Social Media', 'Digital Marketing', 'Conversion Websites', 'Retainers'].map((cat) => (
                 <button
                   key={cat}
                   type="button"
@@ -649,7 +592,7 @@ export default function CommerceShowcase() {
             </div>
 
             <div className="cs-pills">
-              {['All', 'E-Commerce', 'Digital Marketing', 'Web Apps'].map((cat) => (
+              {['All', 'Social Media', 'Digital Marketing', 'Conversion Websites'].map((cat) => (
                 <button
                   key={cat}
                   type="button"

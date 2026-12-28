@@ -4052,12 +4052,12 @@ function Navbar({ activePage, onNavigatePage, theme, toggleTheme }) {
    5. Hero Section
    ========================================================================== */
 const ROLES = [
-  'Frontend Developer',
-  'Digital Marketing',
-  'UI/UX Architect',
-  'Full-Stack Java & React',
-  'Supabase & SQL Engineer',
-  'AI Solutions Builder'
+  'Social Media Manager',
+  'Content & Reels Strategist',
+  'Performance Digital Marketer',
+  'Sales Funnel & Ads Specialist',
+  'Conversion Website Builder',
+  'ROI & Growth Consultant'
 ];
 
 function HeroSection() {
@@ -4109,16 +4109,16 @@ function HeroSection() {
             </div>
 
             <div className="cg-about-box" id="about">
-              <div className="cg-about-kicker">( GET THE FUTURE YOU WANT &middot; ABOUT )</div>
-              <h2>Brands with a pulse, engineered for measurable outcomes.</h2>
+              <div className="cg-about-kicker">( FREELANCE GROWTH PARTNER &middot; ABOUT )</div>
+              <h2>Content, social media &amp; digital marketing built to hit your sales targets.</h2>
               <p>
-                Hi, I&apos;m Belintan &mdash; an MBA graduate, certified frontend developer, and backend Java engineer.
-                I architect enterprise-grade applications using HTML5, CSS3, JavaScript, React, Vue.js, Java, Supabase,
-                and SQL.
+                Hi, I&apos;m Belintan &mdash; an MBA graduate, freelance social media manager, and digital marketer. I
+                handle end-to-end content, reels, social calendars, and Meta &amp; Google Ads for any type of business
+                or organization.
               </p>
               <p>
-                Partner with a full-stack consultant from strategy and database design through deployment and
-                measurable growth.
+                Paired with conversion-focused websites and WhatsApp lead funnels, every campaign is structured to turn
+                attention into measurable sales.
               </p>
             </div>
 
@@ -4149,10 +4149,10 @@ function HeroSection() {
                 <span>Explore capabilities</span>
               </a>
               <a
-                href="/Belintan_B_Resume.pdf"
+                href="/Belintan_B_Resume_Final.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                download="Belintan_B_Resume.pdf"
+                download="Belintan_B_Resume_Final.pdf"
                 className="cg-btn-outline"
               >
                 <span>Resume PDF</span>
@@ -4165,14 +4165,14 @@ function HeroSection() {
             <div className="cg-fig-stage">
               <div className="cg-fig-badge">
                 <span className="cg-dot" aria-hidden="true" />
-                <span>100% Incident Resolution</span>
+                <span>Sales-Target Focused Growth</span>
               </div>
               <div className="cg-fig-frame">
-                <img src="/belintan-hero.jpg" alt="Belintan B. — Software Developer & UI/UX Engineer" />
+                <img src="/belintan-hero.jpg" alt="Belintan B. — Digital Marketer & Social Media Manager" />
               </div>
               <a href="#contact" className="cg-fig-card">
                 <Zap size={16} />
-                <span>Frontend &amp; Full-Stack Consultant &rarr;</span>
+                <span>Social Media &amp; Sales Growth Partner &rarr;</span>
               </a>
             </div>
           </div>
@@ -4211,18 +4211,18 @@ function TechStackSection() {
       <div className="cg-container">
         <div className="cg-tech-head">
           <div>
-            <span className="cg-badge">[ CORE STACK &middot; REACT BITS LOGOLOOP ]</span>
+            <span className="cg-badge">[ GROWTH STACK &amp; CHANNELS ]</span>
             <h2 className="cg-section-title" id="tech-stack-heading" style={{ marginBottom: 8 }}>
-              Core Technologies &amp; Delivery Toolchain
+              Marketing, Content &amp; Web Conversion Toolchain
             </h2>
             <p className="cg-tech-sub">
-              Full-stack production engineering across modern frontend frameworks, scalable Java backends, Supabase real-time databases, and automated Git workflows &mdash; interactive linear showcase with smooth drag, hover magnification, and keyboard navigation.
+              End-to-end execution across social media management, short-form content, Meta &amp; Google Ads, analytics tracking, and fast conversion-ready websites.
             </p>
           </div>
 
-          <div className="cg-tech-indicator" aria-label="Live Technology Pipeline">
+          <div className="cg-tech-indicator" aria-label="Active Growth Pipeline">
             <span className="cg-live-dot" aria-hidden="true" />
-            <span className="cg-indicator-text">Continuous Production Pipeline &bull; 14 Modern Technologies</span>
+            <span className="cg-indicator-text">Active Growth Pipeline &bull; Content, Ads &amp; Web</span>
           </div>
         </div>
 
@@ -4248,16 +4248,16 @@ function TechStackSection() {
 
         <div className="cg-tech-tags-summary">
           <div className="cg-tech-metric-item">
-            <span className="cg-metric-icon" aria-hidden="true">&#x26A1;</span>
-            <span><strong>Sub-100ms</strong> Edge &amp; API Response</span>
+            <span className="cg-metric-icon" aria-hidden="true">&#x1F4C8;</span>
+            <span><strong>Sales-Target</strong> Driven Campaigns</span>
           </div>
           <div className="cg-tech-metric-item">
             <span className="cg-metric-icon" aria-hidden="true">&#x1F6E1;&#xFE0F;</span>
-            <span><strong>100% Code Ownership</strong> &amp; Zero Lock-in</span>
+            <span><strong>100% Brand</strong> Account Ownership</span>
           </div>
           <div className="cg-tech-metric-item">
-            <span className="cg-metric-icon" aria-hidden="true">&#x1F527;</span>
-            <span><strong>Production-Ready</strong> CI/CD &amp; Testing</span>
+            <span className="cg-metric-icon" aria-hidden="true">&#x26A1;</span>
+            <span><strong>Full-Funnel</strong> Pixel &amp; Lead Tracking</span>
           </div>
         </div>
       </div>
@@ -4273,32 +4273,32 @@ function ServicesInsightsSection({ onNavigatePage }) {
     <>
       <section className="cg-section" id="services" aria-labelledby="services-heading">
         <div className="cg-container">
-          <span className="cg-badge">[ 01 &middot; CAPABILITIES &amp; SERVICES ]</span>
+          <span className="cg-badge">[ 01 &middot; SERVICES &amp; GROWTH ]</span>
           <h2 className="cg-section-title" id="services-heading">
-            Corporate Websites, Digital Growth &amp; Business Solutions
+            Social Media Handling, Digital Marketing &amp; Conversion Websites
           </h2>
 
           <div className="cg-svp-banner">
-            <span className="cg-svp-pill">HIGH-CONVERTING DIGITAL PRESENCE</span>
+            <span className="cg-svp-pill">BUILT TO HIT YOUR SALES TARGETS</span>
             <h3 style={{ fontSize: 'clamp(1.3rem, 2.4vw, 1.85rem)', margin: '14px 0 8px' }}>
-              We build premium, high-converting websites and web applications for businesses that want to grow.
+              Consistent content, targeted ads, and high-converting websites for any business or organization.
             </h3>
             <p style={{ color: '#DCEBF7', margin: 0, maxWidth: '760px', lineHeight: 1.6 }}>
-              Without a modern web presence, businesses lose trust. Get enterprise UI quality and clear market
-              positioning from launch.
+              Whether you are a local business, D2C brand, clinic, or organization, I manage your social channels and
+              paid campaigns so every post and ad click moves closer to a sale.
             </p>
 
             <div className="cg-svp-features">
               <div className="cg-svp-feature">
-                <strong>Enterprise Bespoke UI/UX</strong>
+                <strong>Content &amp; Social Media Handling</strong>
                 <p style={{ margin: '6px 0 0', fontSize: '0.88rem', color: '#DCEBF7' }}>
-                  Custom modern business interfaces designed for brand authority and customer conversion.
+                  Monthly content calendars, Reels, carousels, captions, hashtags, and active community &amp; DM handling.
                 </p>
               </div>
               <div className="cg-svp-feature">
-                <strong>Direct Lead Conversion</strong>
+                <strong>Performance Ads &amp; Conversion Websites</strong>
                 <p style={{ margin: '6px 0 0', fontSize: '0.88rem', color: '#DCEBF7' }}>
-                  Structured contact funnels, direct WhatsApp triggers, and seamless client inquiry workflows.
+                  Meta &amp; Google Ads, WhatsApp lead funnels, and fast landing pages engineered to convert traffic into orders.
                 </p>
               </div>
             </div>
@@ -4306,40 +4306,40 @@ function ServicesInsightsSection({ onNavigatePage }) {
         </div>
       </section>
 
-      <section className="cg-section-alt" id="insights" aria-label="Business Portals and Packages">
+      <section className="cg-section-alt" id="insights" aria-label="Growth System and Packages">
         <div className="cg-container">
           <div className="cg-featured-split">
             <div className="cg-featured-visual">
               <span className="cg-svp-pill" style={{ width: 'fit-content' }}>
-                INTERACTIVE ACCELERATOR STUDIO
+                SAAS-STYLE GROWTH ENGINE
               </span>
               <div>
                 <h3 style={{ fontSize: '1.5rem', margin: '0 0 8px' }}>
-                  Enterprise CRM &middot; OfficePortal HRMS &middot; Healthray HMS
+                  Social Content &middot; Paid Ads &middot; WhatsApp &amp; Web Funnels
                 </h3>
               </div>
               <div className="cg-metric-box">
-                <strong style={{ display: 'block', fontSize: '1.2rem' }}>100%</strong>
-                <span style={{ fontSize: '0.75rem', color: '#DCEBF7' }}>Business Ownership</span>
+                <strong style={{ display: 'block', fontSize: '1.2rem' }}>ROI</strong>
+                <span style={{ fontSize: '0.75rem', color: '#DCEBF7' }}>Sales-Target Focused</span>
               </div>
             </div>
 
             <div style={{ padding: '32px', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: '18px' }}>
               <div>
                 <span style={{ fontSize: '0.74rem', fontWeight: 700, letterSpacing: '0.1em', color: '#0070AD', textTransform: 'uppercase' }}>
-                  Business Portals &middot; Live Studio
+                  Full-Funnel Execution &middot; Any Organization
                 </span>
                 <h3 style={{ fontSize: '1.45rem', margin: '8px 0 10px' }}>
-                  Generate, Duplicate &amp; Ship Production Web Portals at Enterprise Speed
+                  Turn Attention Into Qualified Leads &amp; Repeat Sales
                 </h3>
                 <p style={{ margin: 0, color: 'var(--text-secondary)', fontSize: '0.95rem', lineHeight: 1.6 }}>
-                  Explore live CRM, HRMS, and Healthcare business portals, upload reference layouts to preview with
-                  custom brand colors, and prepare standalone client deliverables.
+                  From daily Instagram/LinkedIn handling and short-form Reels to Meta/Google Ads and conversion landing
+                  pages, get one accountable freelance partner focused on your monthly revenue target.
                 </p>
               </div>
               <StarBorder
                 as="a"
-                href="?view=templates"
+                href="#store"
                 color="#FFFFFF"
                 trailColor="#12ABDB"
                 duration={4}
@@ -4355,13 +4355,8 @@ function ServicesInsightsSection({ onNavigatePage }) {
                 backgroundColor="#0070AD"
                 textColor="#FFFFFF"
                 borderColor="rgba(18, 171, 219, 0.5)"
-                onClick={(e) => {
-                  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
-                  e.preventDefault();
-                  onNavigatePage('templates');
-                }}
               >
-                <span>Launch Software Studio</span>
+                <span>Browse Growth Packages</span>
                 <ArrowRight size={16} />
               </StarBorder>
             </div>
@@ -5525,15 +5520,15 @@ function ContactFooter({ onNavigatePage }) {
 
               <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
                 <div style={{ background: 'rgba(255,255,255,0.08)', borderLeft: '3px solid #12ABDB', padding: '12px 14px', borderRadius: '4px' }}>
-                  <strong style={{ display: 'block', fontSize: '0.9rem' }}>Corporate Websites &amp; Growth Marketing</strong>
-                  <span style={{ fontSize: '0.8rem', color: '#CFE4F5' }}>High-converting business sites, SEO, and campaigns.</span>
+                  <strong style={{ display: 'block', fontSize: '0.9rem' }}>Social Media &amp; Content Handling</strong>
+                  <span style={{ fontSize: '0.8rem', color: '#CFE4F5' }}>Reels, posts, calendars &amp; brand management for any business.</span>
                 </div>
                 <div style={{ background: 'rgba(255,255,255,0.08)', borderLeft: '3px solid #12ABDB', padding: '12px 14px', borderRadius: '4px' }}>
-                  <strong style={{ display: 'block', fontSize: '0.9rem' }}>Tailored Business Portals</strong>
-                  <span style={{ fontSize: '0.8rem', color: '#CFE4F5' }}>CRM, HRMS, and Healthcare clinic management portals.</span>
+                  <strong style={{ display: 'block', fontSize: '0.9rem' }}>Performance Ads &amp; Conversion Websites</strong>
+                  <span style={{ fontSize: '0.8rem', color: '#CFE4F5' }}>Meta/Google Ads, WhatsApp funnels &amp; high-converting landing pages.</span>
                 </div>
                 <div style={{ background: 'rgba(255,255,255,0.08)', borderLeft: '3px solid #12ABDB', padding: '12px 14px', borderRadius: '4px' }}>
-                  <strong style={{ display: 'block', fontSize: '0.9rem' }}>Direct Business Consultation</strong>
+                  <strong style={{ display: 'block', fontSize: '0.9rem' }}>Direct Growth Consultation</strong>
                   <span style={{ fontSize: '0.8rem', color: '#CFE4F5' }}>+91 8610662871 &middot; belintan07@gmail.com</span>
                 </div>
               </div>
@@ -5562,7 +5557,7 @@ function ContactFooter({ onNavigatePage }) {
               <div>
                 <h3 style={{ margin: '0 0 6px', fontSize: '1.35rem' }}>Start Your Project</h3>
                 <p style={{ margin: '0 0 16px', color: 'var(--text-secondary)', fontSize: '0.9rem' }}>
-                  Direct inquiry for corporate websites, digital marketing campaigns, or business portals.
+                  Direct inquiry for social media handling, digital marketing campaigns, or conversion websites.
                 </p>
               </div>
 
